@@ -1,8 +1,37 @@
-# varnish 1.0.7.9000
+# varnish 1.0.9 [2025-12-03]
+
+## HOTFIX RELEASE
+
+* Add ORCID icon in the correct source folder, not inst - PR [186](https://github.com/carpentries/varnish/pull/186)
+
+
+# varnish 1.0.8 [2025-12-02]
+
+## NEW FEATURES
+
+* Add ORCID icons for new Cite This Lesson pages - PR [179](https://github.com/carpentries/varnish/pull/179)
+* Add parrot SVGs in place of Glosario superscript terms - PR [177](https://github.com/carpentries/varnish/pull/177)
+* Add config.yaml and template support for dropdown menus to provide links to multi-lingual lessons - 
+  PR[175](https://github.com/carpentries/varnish/pull/175) (implemented @unode)
+* Add support for [Mermaid diagrams](https://css-tricks.com/making-mermaid-diagrams-in-markdown/) - 
+  PR [125](https://github.com/carpentries/varnish/pull/125) (implemented @astroDimitrios)
+
+## BUG FIXES
+
+* Fix accordion underlining - PR [180](https://github.com/carpentries/varnish/pull/180)
+
+
+# varnish 1.0.7 [2025-08-07]
+
+## NEW FEATURES
+
+* Adjust text and background colour for inline code blocks - PR [172](https://github.com/carpentries/varnish/pull/172) ([reported](https://github.com/carpentries/workbench/issues/97) @gcapes, implemented @froggleston)
+* Fix CSS for accordion callout lists, fonts - PR [171](https://github.com/carpentries/varnish/pull/171) ([reported](https://github.com/carpentries/workbench/issues/98) @gcapes, fixed @froggleston)
 
 ## MISC
 
 * Fix pak install when trying to parse .editorconfig files (@froggleston)
+* Fix link anchor colour in dark mode - PR [169](https://github.com/carpentries/varnish/pull/169) (@astroDimitrios)
 
 
 # varnish 1.0.6 [2025-05-06]
